@@ -5,7 +5,7 @@
 # GoReleaser lays the build context out as <os>/<arch>/repopsy and buildx sets
 # TARGETPLATFORM to match. CI reproduces that layout before building, so the
 # image it tests is the image that ships.
-FROM alpine:3.24
+FROM alpine:3.25
 
 # git is the only runtime dependency.
 RUN apk add --no-cache git \
